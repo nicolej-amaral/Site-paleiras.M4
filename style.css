@@ -76,7 +76,8 @@ font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 
 .img_jogadores{
-   width: 300px;
+   width: 100px;
+   height: 100px;
    justify-content: space-around;
    border-radius: 20px;
 }
